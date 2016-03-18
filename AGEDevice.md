@@ -1,5 +1,3 @@
-## AGEDevice
-
 The heart of the AGE engine lies in the `AGEDevice` class.  
 This class takes care of the graphics and scene management of your game.  
 You can include everything you need with the header `<AGE/AGE.h>`  
